@@ -9,21 +9,21 @@ class LoginForm(AuthenticationForm):
         fields = '__all__'
         
     def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs
+        super().__init__(*args, **kwargs)
             
-            for field in self.fields.values()):
-                field.widget.attrs.update({'class': 'form-control mb-3'})
+        for field in self.fields.values():
+            field.widget.attrs.update({'class': 'form-control mb-3'})
                 
-class registerForm(userCreationForm):
+class registerForm(UserCreationForm):
     class Meta:
         model = User
         fields = '__all__'
         
     def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs
+        super().__init__(*args, **kwargs)
             
-            for field in self.fields.values()):
-                field.widget.attrs.update({'class': 'form-control mb-3'})
+        for field in self.fields.values():
+            field.widget.attrs.update({'class': 'form-control mb-3'})
                 
 
 
